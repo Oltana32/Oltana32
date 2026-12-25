@@ -1,16 +1,44 @@
-## Hi there 👋
 
-<!--
-**Oltana32/Oltana32** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Oltana Tesfaye 👋
 
-Here are some ideas to get you started:
+### IT Support | Networking | Systems Administration | Software Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Computer and Information Science professional with practical experience in IT support, network infrastructure, system administration, and software development.
+
+I enjoy solving technical problems, improving IT operations, and building practical technology solutions.
+
+### 🛠️ Technical Skills
+
+- **Programming:** Python, JavaScript, TypeScript, SQL
+- **Backend Development:** Django
+- **Frontend Development:** React, HTML, CSS
+- **Databases:** PostgreSQL, Microsoft SQL Server
+- **Networking:** TCP/IP, VLANs, VPN, DNS, DHCP
+- **IT Administration:** Windows Server, Microsoft 365
+- **Tools:** Git, GitHub, VS Code
+
+### 🚀 Featured Projects
+
+**1. IT Asset Management System**
+- Developed an IT asset management application.
+- Asset registration, tracking, assignment, and maintenance.
+- QR-code-based asset identification.
+- Django, PostgreSQL, React, and TypeScript.
+
+**2. Network Infrastructure Documentation**
+- Enterprise network infrastructure documentation.
+- Network topology, VLANs, routers, switches, and firewall architecture.
+- Network monitoring and troubleshooting documentation.
+
+### 📚 Currently Learning
+
+- Advanced SQL and Database Management
+- Power BI and Data Analytics
+- Python Automation
+- Windows Server and Active Directory
+
+### 🤝 Connect With Me
+
+- LinkedIn: www.linkedin.com/in/oltanatesfaye
+- Email: tesfayeoltana@gmail.com
+- GitHub: https://github.com/Oltana32
