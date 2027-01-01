@@ -35,7 +35,6 @@ I enjoy solving technical problems, improving IT operations, and building practi
 - Advanced SQL and Database Management
 - Power BI and Data Analytics
 - Python Automation
-- Windows Server and Active Directory
 
 ### 🤝 Connect With Me
 
